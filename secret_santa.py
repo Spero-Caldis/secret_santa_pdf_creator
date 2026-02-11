@@ -10,7 +10,6 @@ import os
 def create_locked_pdf(filename, text, password):
     """
     Creates a PDF file with the given text (large & centered), protected with the provided password.
-
     :param filename: Output PDF file name (e.g., 'output.pdf')
     :param text: The word or text to write in the PDF
     :param password: The password to lock the PDF
